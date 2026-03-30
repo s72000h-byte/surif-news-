@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>صوريف الأخبارية | أخبار أولية ذات مصدر موثوق</title>
+  <meta name="description" content="قناة صوريف الإخبارية - أخبار أولية ذات مصدر موثوق أول بأول. العين الساهرة لصوريف.">
+  <meta name="keywords" content="صوريف, أخبار, فلسطين, الخليل, أحرار صوريف">
+  <meta property="og:title" content="صوريف الأخبارية">
+  <meta property="og:description" content="قناة صوريف الإخبارية - أخبار أولية ذات مصدر موثوق أول بأول">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-date">
+        <i class="far fa-calendar-alt"></i>
+        <span id="current-date"></span>
+      </div>
+      <div class="top-bar-social">
+        <a href="https://t.me/ahrarsurif" target="_blank" title="تيلقرام"><i class="fab fa-telegram-plane"></i></a>
+        <a href="https://t.me/Surif_bot" target="_blank" title="بوت التواصل"><i class="fas fa-robot"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Breaking News Ticker -->
+  <div class="breaking-news">
+    <div class="breaking-news-label">
+      <span class="pulse-dot"></span>
+      عاجل
+    </div>
+    <div class="ticker-wrap">
+      <div class="ticker" id="breaking-ticker">
+        <span>جاري تحميل آخر الأخبار...</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header" id="main-header">
+    <div class="container">
+      <nav class="navbar">
+        <div class="logo">
+          <div class="logo-icon">ص</div>
+          <div class="logo-text">
+            <h1>صوريف الأخبارية</h1>
+            <span>العين الساهرة لصوريف 👀</span>
+          </div>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+          <a href="#" class="active">الرئيسية</a>
+          <a href="#footer">تواصل معنا</a>
+        </div>
+
+        <a href="https://t.me/ahrarsurif" target="_blank" class="join-telegram-btn">
+          <i class="fab fa-telegram-plane"></i>
+          انضم للقناة
+        </a>
+
+        <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="القائمة">
+          <i class="fas fa-bars"></i>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-main-card" id="hero-main">
+          <div class="card-image">
+            <span class="placeholder-icon">📰</span>
+          </div>
+          <div class="card-content">
+            <div class="card-category"><i class="fas fa-bolt"></i> خبر رئيسي</div>
+            <h2 id="hero-title">جاري تحميل آخر الأخبار...</h2>
+            <p id="hero-desc">يتم تحميل المحتوى من المصادر الإخبارية العربية الموثوقة</p>
+            <div class="card-meta">
+              <span><i class="far fa-clock"></i> <span id="hero-time">الآن</span></span>
+              <span><i class="far fa-newspaper"></i> <span id="hero-source">المصدر</span></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-side" id="hero-side">
+          <div class="hero-side-card">
+            <div class="card-category"><i class="fas fa-fire"></i> عاجل</div>
+            <h3>جاري التحميل...</h3>
+            <p>يتم تحميل الأخبار</p>
+            <div class="card-meta">
+              <span><i class="far fa-clock"></i> --</span>
+            </div>
+          </div>
+          <div class="hero-side-card">
+            <div class="card-category"><i class="fas fa-globe"></i> دولي</div>
+            <h3>جاري التحميل...</h3>
+            <p>يتم تحميل الأخبار</p>
+            <div class="card-meta">
+              <span><i class="far fa-clock"></i> --</span>
+            </div>
+          </div>
+          <div class="hero-side-card">
+            <div class="card-category"><i class="fas fa-flag"></i> محلي</div>
+            <h3>جاري التحميل...</h3>
+            <p>يتم تحميل الأخبار</p>
+            <div class="card-meta">
+              <span><i class="far fa-clock"></i> --</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="container">
+      <div class="content-grid">
+        <!-- Left Content -->
+        <div class="content-primary">
+
+          <!-- Arabic News Section -> Now strictly Surif News Grid -->
+          <section class="news-section" id="news-section">
+            <div class="section-header">
+              <h2 class="section-title">
+                <i class="fas fa-bolt"></i>
+                أحدث الأخبار
+              </h2>
+              <span class="section-link" id="last-update-time">
+                <i class="fas fa-sync-alt"></i> آخر تحديث: الآن
+              </span>
+            </div>
+
+            <div class="news-grid" id="news-grid">
+              <!-- Loading Skeletons -->
+              <div class="news-card">
+                <div class="news-card-image skeleton skeleton-image"></div>
+                <div class="news-card-body">
+                  <div class="skeleton skeleton-text w-80"></div>
+                  <div class="skeleton skeleton-text w-100"></div>
+                  <div class="skeleton skeleton-text w-60"></div>
+                </div>
+              </div>
+              <div class="news-card">
+                <div class="news-card-image skeleton skeleton-image"></div>
+                <div class="news-card-body">
+                  <div class="skeleton skeleton-text w-80"></div>
+                  <div class="skeleton skeleton-text w-100"></div>
+                  <div class="skeleton skeleton-text w-60"></div>
+                </div>
+              </div>
+              <div class="news-card">
+                <div class="news-card-image skeleton skeleton-image"></div>
+                <div class="news-card-body">
+                  <div class="skeleton skeleton-text w-80"></div>
+                  <div class="skeleton skeleton-text w-100"></div>
+                  <div class="skeleton skeleton-text w-60"></div>
+                </div>
+              </div>
+              <div class="news-card">
+                <div class="news-card-image skeleton skeleton-image"></div>
+                <div class="news-card-body">
+                  <div class="skeleton skeleton-text w-80"></div>
+                  <div class="skeleton skeleton-text w-100"></div>
+                  <div class="skeleton skeleton-text w-60"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+          <!-- Join Channel Widget -->
+          <div class="sidebar-widget join-channel-card">
+            <div class="tg-big-icon">
+              <i class="fab fa-telegram-plane"></i>
+            </div>
+            <h3>انضم لقناة صوريف الأخبارية</h3>
+            <p>تابع آخر الأخبار والتحديثات أولاً بأول عبر قناتنا على تيلقرام</p>
+            <a href="https://t.me/ahrarsurif" target="_blank" class="btn-join-tg">
+              <i class="fab fa-telegram-plane"></i>
+              انضم الآن
+            </a>
+          </div>
+
+          <!-- Channel Stats -->
+          <div class="sidebar-widget">
+            <h3 class="widget-title">
+              <i class="fas fa-chart-bar"></i>
+              إحصائيات القناة
+            </h3>
+            <div class="stats-grid">
+              <div class="stat-item">
+                <span class="stat-number">11.8K</span>
+                <span class="stat-label">مشترك</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">66K+</span>
+                <span class="stat-label">منشور</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">24/7</span>
+                <span class="stat-label">تغطية</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-number">⚡</span>
+                <span class="stat-label">عاجل</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trending News -->
+          <div class="sidebar-widget">
+            <h3 class="widget-title">
+              <i class="fas fa-fire-alt"></i>
+              الأكثر تداولاً
+            </h3>
+            <div class="trending-list" id="trending-list">
+              <div class="trending-item">
+                <div class="trending-number">1</div>
+                <div class="trending-content">
+                  <h4>جاري التحميل...</h4>
+                  <span>--</span>
+                </div>
+              </div>
+              <div class="trending-item">
+                <div class="trending-number">2</div>
+                <div class="trending-content">
+                  <h4>جاري التحميل...</h4>
+                  <span>--</span>
+                </div>
+              </div>
+              <div class="trending-item">
+                <div class="trending-number">3</div>
+                <div class="trending-content">
+                  <h4>جاري التحميل...</h4>
+                  <span>--</span>
+                </div>
+              </div>
+              <div class="trending-item">
+                <div class="trending-number">4</div>
+                <div class="trending-content">
+                  <h4>جاري التحميل...</h4>
+                  <span>--</span>
+                </div>
+              </div>
+              <div class="trending-item">
+                <div class="trending-number">5</div>
+                <div class="trending-content">
+                  <h4>جاري التحميل...</h4>
+                  <span>--</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="main-footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo">
+            <div class="logo-icon">ص</div>
+            <div class="logo-text">
+              <h1>صوريف الأخبارية</h1>
+              <span>العين الساهرة لصوريف</span>
+            </div>
+          </div>
+          <p>قناة صوريف الإخبارية - أخبار أولية ذات مصدر موثوق أول بأول. نقدم لكم تغطية شاملة ومستمرة لأحدث الأخبار
+            المحلية والعربية والدولية.</p>
+          <div class="footer-social">
+            <a href="https://t.me/ahrarsurif" target="_blank"><i class="fab fa-telegram-plane"></i></a>
+            <a href="https://t.me/Surif_bot" target="_blank"><i class="fas fa-robot"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h3>روابط سريعة</h3>
+          <ul>
+            <li><a href="#">الرئيسية</a></li>
+            <li><a href="https://t.me/ahrarsurif" target="_blank"><i class="fab fa-telegram" style="margin-left:4px"></i> قناة تيلقرام</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h3>تواصل معنا</h3>
+          <ul>
+            <li><a href="https://t.me/Surif_bot" target="_blank"><i class="fas fa-robot" style="margin-left:4px"></i>
+                بوت التواصل</a></li>
+            <li><a href="https://t.me/ahrarsurif" target="_blank"><i class="fab fa-telegram"
+                  style="margin-left:4px"></i> القناة الرسمية</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="footer-year"></span> صوريف الأخبارية. جميع الحقوق محفوظة.</span>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scroll-top" aria-label="العودة للأعلى">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Auto-Update Indicator -->
+  <div class="update-indicator" id="update-indicator">
+    <div class="live-dot"></div>
+    <span>مباشر - تحديث تلقائي</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
